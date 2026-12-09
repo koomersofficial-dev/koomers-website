@@ -3,7 +3,7 @@ const CFG = {
   portal: "https://koomers.lg.accuratess.com/",
   email: "koomersofficial@gmail.com",
   phone: "+20 106 292 4201",
-  map: "6 Ahmed Zaki, Al Khassah, Hada'iq El Qobbah, Cairo Governorate 4381610",
+  map: "30.080604130519593, 31.281924863012488",
   wa: "201062924201",
 }; // wa = WhatsApp number, international format, digits only (e.g. 2010xxxxxxxx)
 // ======================
